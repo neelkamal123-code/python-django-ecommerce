@@ -1,6 +1,9 @@
 # Django E-commerce Website
 
 A working Django e-commerce project with customer and admin flows.
+<img width="2436" height="1076" alt="image" src="https://github.com/user-attachments/assets/680e2dc8-f182-4eda-bc4d-aab7ebb8cf40" />
+<img width="2328" height="886" alt="image" src="https://github.com/user-attachments/assets/393dd8c5-39a5-4d0d-b17d-a258cf35ed96" />
+
 
 ## What Is Implemented
 
