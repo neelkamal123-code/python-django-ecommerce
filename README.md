@@ -123,6 +123,17 @@ python manage.py runserver
 - Store: http://127.0.0.1:8000/
 - Admin: http://127.0.0.1:8000/admin/
 
+## How To Start Project (Quick)
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\activate
+python -m pip install -r requirements.txt
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+```
+
 ## How To Use
 
 1. Login to admin and create `Category` entries.
